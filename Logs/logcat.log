@@ -1,1 +1,585 @@
-
+=== WinlatorMali log ===
+Captured: 2026-12-15_13-14-42
+App: 1.2.1 Bionic (23)
+Device: realme RMX5061 (MT6989)
+Android: 15 (SDK 35)
+--------- beginning of system
+12-15 13:11:32.550 25539 25539 D ActivityThread: do gfx trim 40 success
+12-15 13:11:38.829 25539 25539 D ActivityThread: ComponentInfo{com.ludashi.benchmark/com.winlator.cmod.MainActivity} checkFinished=false 2
+12-15 13:11:38.829 25539 25539 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+12-15 13:11:38.849 25539 25539 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1264, 2780), mLastSurfaceSize:Point(1264, 2780), mWidth:1264, mHeight:2780, requestedWidth:1264, requestedHeight:2780, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1264,2780] display=[0,0][1264,2780] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+12-15 13:11:38.850 25539 25539 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(1264, 2780), lastSurfaceSize:Point(1264, 2780), format:-1, blastBufferQueue:null
+12-15 13:11:38.872 25539 25539 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+12-15 13:11:38.989 25539 25539 W VRI[MainActivity]: handleResized abandoned!
+12-15 13:11:47.549 25539 25539 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(1264, 2640), lastSurfaceSize:Point(0, 0), format:-2, blastBufferQueue:null
+12-15 13:11:47.557 25539 25539 W VRI[MainActivity]: handleResized abandoned!
+12-15 13:11:47.557 25539 25539 W VRI[MainActivity]: handleResized, msg:, frameChanged:false, configChanged:false, displayChanged:false, attachedFrameChanged:false, compatScaleChanged:false, pendingDragResizing=false
+12-15 13:11:47.777 25539 25539 W VRI[MainActivity]: handleResized abandoned!
+12-15 13:11:53.764 25539 25539 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1264, 2780), mLastSurfaceSize:Point(1264, 2780), mWidth:1264, mHeight:2780, requestedWidth:1264, requestedHeight:2780, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1264,2780] display=[0,0][1264,2780] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+12-15 13:11:53.807 25539 25539 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1264, 2780), mLastSurfaceSize:Point(1264, 2780), mWidth:1264, mHeight:2780, requestedWidth:1264, requestedHeight:2780, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1264,2780] display=[0,0][1264,2780] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+12-15 13:11:56.733 25539 25539 D ActivityThread: ComponentInfo{com.ludashi.benchmark/com.winlator.cmod.MainActivity} checkFinished=false 2
+12-15 13:11:56.733 25539 25539 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+12-15 13:11:56.739 25539 25539 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1264, 2780), mLastSurfaceSize:Point(1264, 2780), mWidth:1264, mHeight:2780, requestedWidth:1264, requestedHeight:2780, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1264,2780] display=[0,0][1264,2780] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+12-15 13:11:56.739 25539 25539 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(1264, 2780), lastSurfaceSize:Point(1264, 2780), format:-1, blastBufferQueue:null
+12-15 13:11:56.803 25539 25539 W VRI[MainActivity]: handleResized abandoned!
+12-15 13:12:32.769 25539 25539 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+12-15 13:12:32.818 25539 25539 D ActivityThread: ComponentInfo{com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity} checkFinished=false 2
+12-15 13:12:32.818 25539 25539 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+12-15 13:12:32.822 25539 25539 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+12-15 13:12:32.825 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(0, 0), format:-2, blastBufferQueue:null
+12-15 13:12:32.834 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:true, surfaceControlChanged:true, transformHintChanged:true, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(0, 0), mWidth:-1, mHeight:-1, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+12-15 13:12:32.834 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(0, 0), format:-3, blastBufferQueue:null
+12-15 13:12:32.862 25539 25539 W VRI[XServerDisplayActivity]: handleResized, msg:, frameChanged:false, configChanged:false, displayChanged:false, attachedFrameChanged:false, compatScaleChanged:false, pendingDragResizing=false
+12-15 13:12:32.862 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][2780,1264]}, relayoutAsync:true, mSyncSeqId:0
+12-15 13:12:32.862 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@44798d9
+12-15 13:12:33.259 25539 25539 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1264, 2780), mLastSurfaceSize:Point(1264, 2780), mWidth:1264, mHeight:2780, requestedWidth:1264, requestedHeight:2780, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1264,2780] display=[0,0][1264,2780] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+12-15 13:12:33.264 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:12:33.264 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:12:33.318 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:12:33.319 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:12:33.321 25539 25539 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1264, 2780), mLastSurfaceSize:Point(1264, 2780), mWidth:1264, mHeight:2780, requestedWidth:1264, requestedHeight:2780, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1264,2780] display=[0,0][1264,2780] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+12-15 13:13:53.460 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:13:54.153 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][2780,1264]}, relayoutAsync:true, mSyncSeqId:0
+12-15 13:13:54.153 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@44798d9
+12-15 13:13:55.385 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:13:55.423 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:13:55.751 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][2780,1264]}, relayoutAsync:true, mSyncSeqId:0
+12-15 13:13:55.751 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@44798d9
+--------- beginning of main
+12-15 13:13:58.233 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:13:58.234 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:13:58.234 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:13:58.235 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:13:58.235 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:13:58.235 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:13:58.332 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 4
+12-15 13:13:58.337 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:13:58.337 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:13:58.338 25539 25539 V SystemSensorManagerExtImpl: unRegisterListener by com.winlator.cmod.XServerDisplayActivity@529e327
+12-15 13:13:58.341 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,window dying
+12-15 13:13:58.341 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,unregisterSystemUIBroadcastReceiver 
+12-15 13:13:58.341 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity, unregisterSystemUIBroadcastReceiver failed java.lang.IllegalArgumentException: Receiver not registered: android.view.OplusScrollToTopManager$2@2bcbbd8
+12-15 13:13:58.341 25539 25539 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@4869f27
+12-15 13:13:58.341 25539 25539 D OplusCursorFeedback: editorDetachFromWindow android.widget.Editor@ca7fb31
+12-15 13:13:58.342 25539 25539 D OplusScrollToTopManager: PopupWindow:93048c7,window dying
+12-15 13:13:58.342 25539 25539 D OplusScrollToTopManager: PopupWindow:93048c7,unregisterSystemUIBroadcastReceiver 
+12-15 13:13:58.342 25539 25539 D OplusScrollToTopManager: PopupWindow:93048c7, unregisterSystemUIBroadcastReceiver failed java.lang.IllegalArgumentException: Receiver not registered: android.view.OplusScrollToTopManager$2@af51216
+12-15 13:13:58.342 25539 25539 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@ad58719
+12-15 13:13:58.342 25539 25539 D HWUI    : RenderProxy::destroy: this=0x7c42150d00, mContext=0x7cb8a14000
+12-15 13:13:58.343 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7c50e8c540, surface=NULL
+12-15 13:13:58.353 25539 25573 D HWUI    : endAllActiveAnimators on 0x7cef3a6a00 (DropDownListView) with handle 0x7cf1571220
+12-15 13:13:58.353 25539 25539 D BLASTBufferQueue: [VRI[PopupWindow:93048c7]#18](f:0,a:3) destructor()
+12-15 13:13:58.353 25539 25539 D BufferQueueConsumer: [VRI[PopupWindow:93048c7]#18(BLAST Consumer)18](id:63c300000012,api:0,p:-1,c:25539) disconnect
+12-15 13:13:58.356 25539 25539 D HWUI    : RenderProxy::destroy: this=0x7c50b2f700, mContext=0x7cb89ea000
+12-15 13:13:58.356 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7c50e85b00, surface=NULL
+12-15 13:13:58.356 25539 25539 D BLASTBufferQueue: [VRI[XServerDisplayActivity]#17](f:0,a:3) destructor()
+12-15 13:13:58.356 25539 25539 D BufferQueueConsumer: [VRI[XServerDisplayActivity]#17(BLAST Consumer)17](id:63c300000011,api:0,p:-1,c:25539) disconnect
+12-15 13:13:58.397 25539 25539 D VRI[XServerDisplayActivity]: onFocusEvent true
+12-15 13:13:58.397 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: , type: 2, call: android.view.InsetsController.controlAnimationUnchecked:1454 android.view.InsetsController.applyAnimation:2164 android.view.InsetsController.applyAnimation:2138 android.view.InsetsController.onControlsChanged:1148 android.view.ViewRootImpl.handleInsetsControlChanged:2563 android.view.ViewRootImpl.-$$Nest$mhandleInsetsControlChanged:0 android.view.ViewRootImpl$ViewRootHandler.handleMessageImpl:7572 android.view.ViewRootImpl$ViewRootHandler.handleMessage:7511 android.os.Handler.dispatchMessage:112 android.os.Looper.loopOnce:288 
+12-15 13:13:58.398 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:13:58.398 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:13:58.400 25539 25539 E OplusDisplayModeManager: has been initialized.
+12-15 13:13:58.766 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: , type: 2, call: android.view.InsetsController.notifyFinished:1856 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:86 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:995 android.os.Handler.dispatchMessage:105 android.os.Looper.loopOnce:288 android.os.Looper.loop:393 android.app.ActivityThread.main:9529 java.lang.reflect.Method.invoke:-2 
+12-15 13:13:59.401 25539 25577 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,This com.android.internal.policy.DecorView{f465365 V.E...... R....... 0,0-2780,1264 alpha=1.0 viewInfo = }[XServerDisplayActivity] change focus to true
+12-15 13:13:59.704 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:13:59.738 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7c50e85b00, surface=NULL
+12-15 13:13:59.739 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7c50e8c540, surface=NULL
+12-15 13:13:59.826 25539 25539 I VelocityTracker: LSQ2 speed rezero
+12-15 13:13:59.827 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:13:59.827 25539 25539 I VelocityTracker: LSQ2 speed rezero
+12-15 13:13:59.827 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:00.035 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:00.238 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:00.238 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:00.238 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:00.240 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:00.240 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:00.240 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:00.280 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 5
+12-15 13:14:00.385 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 6
+12-15 13:14:00.401 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:00.431 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 5
+12-15 13:14:00.508 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 6
+12-15 13:14:00.508 25539 25539 I VelocityTracker: LSQ2 speed rezero
+12-15 13:14:00.510 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:00.625 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:00.625 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:00.984 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:01.180 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:01.180 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:01.354 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:01.783 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 5
+12-15 13:14:02.244 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:02.244 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:02.244 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:02.248 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:02.248 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:02.248 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:02.914 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 6
+12-15 13:14:02.914 25539 25539 I VelocityTracker: LSQ2 speed rezero
+12-15 13:14:02.914 25539 25539 I VelocityTracker: LSQ2 speed rezero
+12-15 13:14:03.266 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:03.266 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:04.253 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:04.253 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:04.254 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:04.257 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:04.257 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:04.257 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:06.260 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:06.260 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:06.261 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:06.263 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:06.263 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:06.263 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:08.266 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:08.266 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:08.266 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:08.268 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:08.268 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:08.268 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:09.134 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:09.185 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:09.186 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:09.445 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:09.488 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:09.488 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:09.621 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:09.683 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:09.683 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:09.775 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:09.850 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:09.851 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:09.920 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:10.012 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:10.012 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:10.271 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:10.271 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:10.272 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:10.273 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:10.274 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:10.274 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:10.674 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:10.674 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:10.853 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:10.853 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:10.855 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:11.004 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:11.004 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:11.005 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:11.165 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:11.165 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:11.169 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:11.332 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:11.332 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:11.334 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:11.500 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:11.500 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:11.510 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:11.667 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:11.667 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:11.675 25539 27976 D XServerDisplayActivity: onModifyWindowProperty: Changed property _NET_WM_USER_TIME for window 25165872
+12-15 13:14:12.276 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:12.276 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:12.276 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:12.278 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:12.278 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:12.278 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:12.280 25539 27986 I RamBoosterComponent: Intelligence Alert: Rapid usage growth detected (+5%). Proactively trimming background bloat.
+12-15 13:14:12.283 25539 29515 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:12.284 25539 29515 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:12.284 25539 29515 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:12.287 25539 29515 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:12.287 25539 29515 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:12.287 25539 29515 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:12.288 25539 29515 D RamBoosterComponent: Native Pressure: 698MB for 2000ms
+12-15 13:14:12.288 25539 29515 I RamBooster-Native: WAVE 1: Initial Pulse (731912233 bytes)
+12-15 13:14:13.154 25539 29515 I RamBooster-Native: Locking physical RAM for 2000 ms...
+12-15 13:14:13.347 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:13.347 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:13.755 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:13.756 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:14.306 25539 25539 D Activity: dispatchKeyEvent to com.winlator.cmod.XServerDisplayActivity@529e327 will call onBackPressed
+12-15 13:14:14.333 25539 25539 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=1, smallestScreenWidthDp=425, residentWS=false, scenario=0, bounds=Rect(0, 0 - 2780, 1264), relayoutAsync=true, flags=0, newFlags=1457534248, title=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity
+12-15 13:14:14.333 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][2780,1264]}, relayoutAsync:true, mSyncSeqId:0
+12-15 13:14:14.333 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@44798d9
+12-15 13:14:14.333 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity)/@0x200ad1c,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:15.241 25539 29515 I RamBooster-Native: Booster Cycle Finished. Reclaimed space total: 731912233 bytes
+12-15 13:14:16.020 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:16.020 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:16.074 25539 25539 D OplusViewDebugManager: OplusViewDebugManager Constructor android.view.debug.OplusViewDebugManager@104c8e6 [mHasViewDebugProperty true] [mHasMsgDebugProperty false] [DEBUG false] [EXTRAINFOENABLE false] [LIGHT_OS false]
+12-15 13:14:16.074 25539 25539 D OplusViewDebugManager: OplusViewDebugManager Constructor android.view.debug.OplusViewDebugManager@c23ce27 [mHasViewDebugProperty true] [mHasMsgDebugProperty false] [DEBUG false] [EXTRAINFOENABLE false] [LIGHT_OS false]
+12-15 13:14:16.074 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:16.074 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:17.741 25539 29515 I RamBoosterComponent: Boost Result: Freed 107MB
+12-15 13:14:18.278 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:18.279 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:18.284 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:18.284 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:18.284 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:18.286 25539 25539 I oplus.android.OplusFrameworkFactoryImpl: get feature:IOplusDynamicVsyncFeature
+12-15 13:14:18.286 25539 25539 I oplus.android.OplusFrameworkFactoryImpl: get feature:IOplusDynamicVsyncFeature
+12-15 13:14:18.286 25539 25539 I oplus.android.OplusFrameworkFactoryImpl: get feature:IOplusDynamicVsyncFeature
+12-15 13:14:18.286 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:18.287 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:18.287 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:18.296 25539 25539 D WindowManager: Add to mViews: com.android.internal.policy.DecorView{26d73e1 V.E...... R.....I. 0,0-0,0 alpha=1.0 viewInfo = }[XServerDisplayActivity],pkg= com.ludashi.benchmark
+12-15 13:14:18.297 25539 25573 D skia    : setRusSupported enable 1
+12-15 13:14:18.301 25539 25539 D ViewRootImplExtImpl: onDisplayChanged -1 for VRI android.view.ViewRootImpl@45d51f4
+12-15 13:14:18.302 25539 25539 E OplusBracketLog: [OplusViewMirrorManager] updateHostViewRootIfNeeded, not support android.view.ViewRootImpl@45d51f4
+12-15 13:14:18.309 25539 25539 D BufferQueueConsumer: [](id:63c300000013,api:0,p:-1,c:25539) connect: controlledByApp=false
+12-15 13:14:18.312 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity)/@0x32ceb8c,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:18.317 25539 25573 D BLASTBufferQueue: [VRI[XServerDisplayActivity]#19](f:0,a:1) acquireNextBufferLocked size=1300x1456 mFrameNumber=1 applyTransaction=true mTimestamp=72842324415572(auto) mPendingTransactions.size=0 graphicBufferId=109689169772784 transform=7
+12-15 13:14:18.317 25539 25573 D VRI[XServerDisplayActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true syncBuffer=false
+12-15 13:14:18.318 25539 25539 D VRI[XServerDisplayActivity]: draw finished. seqId=0
+12-15 13:14:18.319 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:18.324 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: statusBars navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: statusBars navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: navigationBars, type: 2, call: android.view.InsetsController.controlAnimationUnchecked:1454 android.view.InsetsController.applyAnimation:2164 android.view.InsetsController.applyAnimation:2138 android.view.InsetsController.onControlsChanged:1140 android.view.ViewRootImpl.handleInsetsControlChanged:2563 android.view.ViewRootImpl.-$$Nest$mhandleInsetsControlChanged:0 android.view.ViewRootImpl$ViewRootHandler.handleMessageImpl:7572 android.view.ViewRootImpl$ViewRootHandler.handleMessage:7511 android.os.Handler.dispatchMessage:112 android.os.Looper.loopOnce:288 
+12-15 13:14:18.324 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:18.324 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:18.330 25539 25539 E OplusDisplayModeManager: has been initialized.
+12-15 13:14:18.331 25539 25539 D SurfaceView: 95460250 dispatchDraw mDrawFinished true isAboveParent false (mPrivateFlags & PFLAG_SKIP_DRAW) 128
+12-15 13:14:18.331 25539 25539 D SurfaceView: 95460250 clearSurfaceViewPort mCornerRadius 0.0
+12-15 13:14:18.342 25539 25573 D VRI[XServerDisplayActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=2 didProduceBuffer=true syncBuffer=false
+12-15 13:14:18.342 25539 25573 D VRI[XServerDisplayActivity]: draw finished. seqId=0
+12-15 13:14:18.342 25539 25573 D VRI[XServerDisplayActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=2 didProduceBuffer=true syncBuffer=false
+12-15 13:14:18.342 25539 25539 D VRI[XServerDisplayActivity]: draw finished. seqId=0
+12-15 13:14:18.342 25539 25539 D VRI[XServerDisplayActivity]: onFocusEvent false
+12-15 13:14:18.367 25539 25539 D VRI[XServerDisplayActivity]: onFocusEvent true
+12-15 13:14:18.630 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: statusBars navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: statusBars navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: navigationBars, type: 2, call: android.view.InsetsController.notifyFinished:1856 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:86 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:995 android.os.Handler.dispatchMessage:105 android.os.Looper.loopOnce:288 android.os.Looper.loop:393 android.app.ActivityThread.main:9529 java.lang.reflect.Method.invoke:-2 
+12-15 13:14:18.729 25539 25539 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=1, smallestScreenWidthDp=425, residentWS=false, scenario=0, bounds=Rect(0, 0 - 2780, 1264), relayoutAsync=true, flags=0, newFlags=1457534248, title=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity
+12-15 13:14:18.729 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][2780,1264]}, relayoutAsync:true, mSyncSeqId:0
+12-15 13:14:18.729 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@44798d9
+12-15 13:14:18.729 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity)/@0x200ad1c,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:19.323 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:19.323 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:19.348 25539 25577 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,This com.android.internal.policy.DecorView{f465365 V.E...... R....... 0,0-2780,1264 alpha=1.0 viewInfo = }[XServerDisplayActivity] change focus to false
+12-15 13:14:19.380 25539 25577 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,This com.android.internal.policy.DecorView{26d73e1 V.E...... R......D 0,0-1108,1264 aid=1073741843 alpha=1.0 viewInfo = }[XServerDisplayActivity] change focus to true
+12-15 13:14:19.952 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:19.952 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:20.289 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:20.290 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:20.290 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:20.292 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:20.292 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:20.292 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:20.706 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:20.706 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:20.707 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,window dying
+12-15 13:14:20.707 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,unregisterSystemUIBroadcastReceiver 
+12-15 13:14:20.707 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity, unregisterSystemUIBroadcastReceiver failed java.lang.IllegalArgumentException: Receiver not registered: android.view.OplusScrollToTopManager$2@1a98084
+12-15 13:14:20.707 25539 25539 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@ff79960
+12-15 13:14:20.707 25539 25539 D OplusCursorFeedback: editorDetachFromWindow android.widget.Editor@46c206d
+12-15 13:14:20.708 25539 25539 D HWUI    : RenderProxy::destroy: this=0x7c50b2dc00, mContext=0x7cb89ea000
+12-15 13:14:20.708 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7c41ca0ec0, surface=NULL
+12-15 13:14:20.714 25539 25550 D BLASTBufferQueue: [VRI[XServerDisplayActivity]#19](f:0,a:3) destructor()
+12-15 13:14:20.714 25539 25550 D BufferQueueConsumer: [VRI[XServerDisplayActivity]#19(BLAST Consumer)19](id:63c300000013,api:0,p:-1,c:25539) disconnect
+12-15 13:14:20.730 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: , type: 2, call: android.view.InsetsController.controlAnimationUnchecked:1454 android.view.InsetsController.applyAnimation:2164 android.view.InsetsController.applyAnimation:2138 android.view.InsetsController.onControlsChanged:1148 android.view.ViewRootImpl.handleInsetsControlChanged:2563 android.view.ViewRootImpl.-$$Nest$mhandleInsetsControlChanged:0 android.view.ViewRootImpl$ViewRootHandler.handleMessageImpl:7572 android.view.ViewRootImpl$ViewRootHandler.handleMessage:7511 android.os.Handler.dispatchMessage:112 android.os.Looper.loopOnce:288 
+12-15 13:14:20.743 25539 25539 E OplusDisplayModeManager: has been initialized.
+12-15 13:14:20.744 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:20.744 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:20.745 25539 25539 D VRI[XServerDisplayActivity]: onFocusEvent true
+12-15 13:14:21.095 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: , type: 2, call: android.view.InsetsController.notifyFinished:1856 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:86 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:995 android.os.Handler.dispatchMessage:105 android.os.Looper.loopOnce:288 android.os.Looper.loop:393 android.app.ActivityThread.main:9529 java.lang.reflect.Method.invoke:-2 
+12-15 13:14:21.679 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:21.679 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:21.750 25539 25577 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,This com.android.internal.policy.DecorView{f465365 V.E...... R....... 0,0-2780,1264 aid=1 alpha=1.0 viewInfo = }[XServerDisplayActivity] change focus to true
+12-15 13:14:22.261 25539 25539 D Activity: dispatchKeyEvent to com.winlator.cmod.XServerDisplayActivity@529e327 will call onBackPressed
+12-15 13:14:22.292 25539 25539 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=1, smallestScreenWidthDp=425, residentWS=false, scenario=0, bounds=Rect(0, 0 - 2780, 1264), relayoutAsync=true, flags=0, newFlags=1457534248, title=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity
+12-15 13:14:22.293 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][2780,1264]}, relayoutAsync:true, mSyncSeqId:0
+12-15 13:14:22.293 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@44798d9
+12-15 13:14:22.293 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity)/@0x200ad1c,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:22.295 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:22.295 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:22.295 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:22.298 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:22.298 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:22.298 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:23.929 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:23.929 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:24.301 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:24.301 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:24.301 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:24.303 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:24.303 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:24.303 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:25.204 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:25.204 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:26.256 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:26.256 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:26.306 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:26.306 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:26.306 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:26.308 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:26.308 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:26.308 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:27.224 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:27.224 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:27.242 25539 25539 I oplus.android.OplusFrameworkFactoryImpl: get feature:IOplusDynamicVsyncFeature
+12-15 13:14:27.242 25539 25539 I oplus.android.OplusFrameworkFactoryImpl: get feature:IOplusDynamicVsyncFeature
+12-15 13:14:27.242 25539 25539 I oplus.android.OplusFrameworkFactoryImpl: get feature:IOplusDynamicVsyncFeature
+12-15 13:14:27.250 25539 25539 D WindowManager: Add to mViews: com.android.internal.policy.DecorView{1deaaed V.E...... R.....I. 0,0-0,0 alpha=1.0 viewInfo = }[XServerDisplayActivity],pkg= com.ludashi.benchmark
+12-15 13:14:27.250 25539 25573 D skia    : setRusSupported enable 1
+12-15 13:14:27.255 25539 25539 D ViewRootImplExtImpl: onDisplayChanged -1 for VRI android.view.ViewRootImpl@4b20d70
+12-15 13:14:27.257 25539 25539 E OplusBracketLog: [OplusViewMirrorManager] updateHostViewRootIfNeeded, not support android.view.ViewRootImpl@4b20d70
+12-15 13:14:27.269 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: statusBars navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: statusBars navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: navigationBars, type: 2, call: android.view.InsetsController.controlAnimationUnchecked:1454 android.view.InsetsController.applyAnimation:2164 android.view.InsetsController.applyAnimation:2138 android.view.InsetsController.onControlsChanged:1140 android.view.ViewRootImpl.relayoutWindow:10369 android.view.ViewRootImpl.performTraversals:4158 android.view.ViewRootImpl.doTraversal:3311 android.view.ViewRootImpl$TraversalRunnable.run:11521 android.view.Choreographer$CallbackRecord.run:1638 android.view.Choreographer$CallbackRecord.run:1647 
+12-15 13:14:27.269 25539 25539 D BufferQueueConsumer: [](id:63c300000014,api:0,p:-1,c:25539) connect: controlledByApp=false
+12-15 13:14:27.276 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity)/@0x8bdffa3,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:27.282 25539 25573 D BLASTBufferQueue: [VRI[XServerDisplayActivity]#20](f:0,a:1) acquireNextBufferLocked size=1300x1456 mFrameNumber=1 applyTransaction=true mTimestamp=72851289594572(auto) mPendingTransactions.size=0 graphicBufferId=109689169772795 transform=7
+12-15 13:14:27.282 25539 25573 D VRI[XServerDisplayActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true syncBuffer=false
+12-15 13:14:27.283 25539 25539 D VRI[XServerDisplayActivity]: draw finished. seqId=0
+12-15 13:14:27.284 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:27.284 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:27.284 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:27.288 25539 25539 E OplusDisplayModeManager: has been initialized.
+12-15 13:14:27.288 25539 25539 D SurfaceView: 95460250 dispatchDraw mDrawFinished true isAboveParent false (mPrivateFlags & PFLAG_SKIP_DRAW) 128
+12-15 13:14:27.288 25539 25539 D SurfaceView: 95460250 clearSurfaceViewPort mCornerRadius 0.0
+12-15 13:14:27.298 25539 25573 D VRI[XServerDisplayActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=2 didProduceBuffer=true syncBuffer=false
+12-15 13:14:27.298 25539 25539 D VRI[XServerDisplayActivity]: draw finished. seqId=0
+12-15 13:14:27.299 25539 25539 D VRI[XServerDisplayActivity]: onFocusEvent false
+12-15 13:14:27.343 25539 25539 D VRI[XServerDisplayActivity]: onFocusEvent true
+12-15 13:14:27.571 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: statusBars navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: statusBars navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: navigationBars, type: 2, call: android.view.InsetsController.notifyFinished:1856 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:86 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:995 android.os.Handler.dispatchMessage:105 android.os.Looper.loopOnce:288 android.os.Looper.loop:393 android.app.ActivityThread.main:9529 java.lang.reflect.Method.invoke:-2 
+12-15 13:14:27.670 25539 25539 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=1, smallestScreenWidthDp=425, residentWS=false, scenario=0, bounds=Rect(0, 0 - 2780, 1264), relayoutAsync=true, flags=0, newFlags=1457534248, title=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity
+12-15 13:14:27.670 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][2780,1264]}, relayoutAsync:true, mSyncSeqId:0
+12-15 13:14:27.670 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@44798d9
+12-15 13:14:27.671 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity)/@0x200ad1c,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:28.079 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:28.079 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:28.306 25539 25577 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,This com.android.internal.policy.DecorView{f465365 V.E...... R....... 0,0-2780,1264 aid=1 alpha=1.0 viewInfo = }[XServerDisplayActivity] change focus to false
+12-15 13:14:28.311 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:28.311 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:28.312 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:28.313 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:28.313 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:28.314 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:28.356 25539 25577 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,This com.android.internal.policy.DecorView{1deaaed V.E...... R......D 0,0-1108,1264 aid=1073741850 alpha=1.0 viewInfo = }[XServerDisplayActivity] change focus to true
+12-15 13:14:28.727 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:28.728 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:28.729 25539 25539 D GameModeSignal: GameState set: playing=true (mode=3)
+12-15 13:14:28.751 25539 25539 D PerfPriority: Priority boost: upgraded 0 thread(s) (guestRootPid=27984)
+12-15 13:14:28.758 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7c41ca0ec0, surface=NULL
+12-15 13:14:28.766 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,window dying
+12-15 13:14:28.766 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,unregisterSystemUIBroadcastReceiver 
+12-15 13:14:28.766 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity, unregisterSystemUIBroadcastReceiver failed java.lang.IllegalArgumentException: Receiver not registered: android.view.OplusScrollToTopManager$2@1a7343
+12-15 13:14:28.766 25539 25539 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@b82909c
+12-15 13:14:28.766 25539 25539 D OplusCursorFeedback: editorDetachFromWindow android.widget.Editor@333adc0
+12-15 13:14:28.767 25539 25539 D HWUI    : RenderProxy::destroy: this=0x7c42155200, mContext=0x7cb8a14000
+12-15 13:14:28.767 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7db8312040, surface=NULL
+12-15 13:14:28.767 25539 25539 D BLASTBufferQueue: [VRI[XServerDisplayActivity]#20](f:0,a:3) destructor()
+12-15 13:14:28.767 25539 25539 D BufferQueueConsumer: [VRI[XServerDisplayActivity]#20(BLAST Consumer)20](id:63c300000014,api:0,p:-1,c:25539) disconnect
+12-15 13:14:28.775 25539 25539 D WindowManager: Add to mViews: android.widget.LinearLayout{e13da3e V.E...... ......I. 0,0-0,0 alpha=1.0 viewInfo = },pkg= com.ludashi.benchmark
+12-15 13:14:28.775 25539 25573 D skia    : setRusSupported enable 1
+12-15 13:14:28.783 25539 25539 D ViewRootImplExtImpl: onDisplayChanged -1 for VRI android.view.ViewRootImpl@f98fdb5
+12-15 13:14:28.787 25539 25539 E OplusBracketLog: [OplusViewMirrorManager] updateHostViewRootIfNeeded, not support android.view.ViewRootImpl@f98fdb5
+12-15 13:14:28.791 25539 25539 D BufferQueueConsumer: [](id:63c300000015,api:0,p:-1,c:25539) connect: controlledByApp=false
+12-15 13:14:28.793 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=Toast)/@0xda8c031,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:28.799 25539 25573 D BLASTBufferQueue: [VRI[Toast]#21](f:0,a:1) acquireNextBufferLocked size=805x149 mFrameNumber=1 applyTransaction=true mTimestamp=72852806077726(auto) mPendingTransactions.size=0 graphicBufferId=109689169772803 transform=7
+12-15 13:14:28.799 25539 25573 D VRI[Toast]: Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true syncBuffer=false
+12-15 13:14:28.799 25539 25539 D VRI[Toast]: draw finished. seqId=0
+12-15 13:14:28.800 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: , type: 2, call: android.view.InsetsController.controlAnimationUnchecked:1454 android.view.InsetsController.applyAnimation:2164 android.view.InsetsController.applyAnimation:2138 android.view.InsetsController.onControlsChanged:1148 android.view.ViewRootImpl.handleInsetsControlChanged:2563 android.view.ViewRootImpl.-$$Nest$mhandleInsetsControlChanged:0 android.view.ViewRootImpl$ViewRootHandler.handleMessageImpl:7572 android.view.ViewRootImpl$ViewRootHandler.handleMessage:7511 android.os.Handler.dispatchMessage:112 android.os.Looper.loopOnce:288 
+12-15 13:14:28.800 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:28.800 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:28.800 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:28.803 25539 25573 D VRI[Toast]: Received frameCommittedCallback lastAttemptedDrawFrameNum=2 didProduceBuffer=false syncBuffer=false
+12-15 13:14:28.803 25539 25539 D VRI[Toast]: draw finished. seqId=0
+12-15 13:14:28.803 25539 25539 E OplusDisplayModeManager: has been initialized.
+12-15 13:14:28.807 25539 25539 D VRI[XServerDisplayActivity]: onFocusEvent true
+12-15 13:14:29.023 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:29.023 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:29.023 25539 25539 W VRI[Toast]: handleResized abandoned!
+12-15 13:14:29.153 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: , type: 2, call: android.view.InsetsController.notifyFinished:1856 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:86 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:995 android.os.Handler.dispatchMessage:105 android.os.Looper.loopOnce:288 android.os.Looper.loop:393 android.app.ActivityThread.main:9529 java.lang.reflect.Method.invoke:-2 
+12-15 13:14:29.408 25539 25539 D Activity: dispatchKeyEvent to com.winlator.cmod.XServerDisplayActivity@529e327 will call onBackPressed
+12-15 13:14:29.436 25539 25539 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=1, smallestScreenWidthDp=425, residentWS=false, scenario=0, bounds=Rect(0, 0 - 2780, 1264), relayoutAsync=true, flags=0, newFlags=1457534248, title=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity
+12-15 13:14:29.436 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][2780,1264]}, relayoutAsync:true, mSyncSeqId:0
+12-15 13:14:29.436 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@44798d9
+12-15 13:14:29.436 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity)/@0x200ad1c,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:29.809 25539 25577 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,This com.android.internal.policy.DecorView{f465365 V.E...... R....... 0,0-2780,1264 aid=1 alpha=1.0 viewInfo = }[XServerDisplayActivity] change focus to true
+12-15 13:14:30.317 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:30.317 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:30.317 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:30.319 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:30.319 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:30.320 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:30.766 25539 25539 D OplusScrollToTopManager: Toast,window dying
+12-15 13:14:30.767 25539 25539 D OplusScrollToTopManager: Toast,unregisterSystemUIBroadcastReceiver 
+12-15 13:14:30.767 25539 25539 D OplusScrollToTopManager: Toast, unregisterSystemUIBroadcastReceiver failed java.lang.IllegalArgumentException: Receiver not registered: android.view.OplusScrollToTopManager$2@19b7a95
+12-15 13:14:30.767 25539 25539 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@8c507bb
+12-15 13:14:30.767 25539 25539 D HWUI    : RenderProxy::destroy: this=0x7c42156400, mContext=0x7cb89ea000
+12-15 13:14:30.767 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7c55e181c0, surface=NULL
+12-15 13:14:30.768 25539 25539 D BLASTBufferQueue: [VRI[Toast]#21](f:0,a:1) destructor()
+12-15 13:14:30.768 25539 25539 D BufferQueueConsumer: [VRI[Toast]#21(BLAST Consumer)21](id:63c300000015,api:0,p:-1,c:25539) disconnect
+12-15 13:14:31.271 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:31.271 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:31.358 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:31.358 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:32.322 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:32.322 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:32.323 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:32.324 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:32.324 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:32.324 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:33.822 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:33.822 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:33.851 25539 25539 D WindowManager: Add to mViews: android.widget.LinearLayout{2f35e7c V.E...... ......I. 0,0-0,0 alpha=1.0 viewInfo = },pkg= com.ludashi.benchmark
+12-15 13:14:33.851 25539 25573 D skia    : setRusSupported enable 1
+12-15 13:14:33.854 25539 25539 D ViewRootImplExtImpl: onDisplayChanged -1 for VRI android.view.ViewRootImpl@905058b
+12-15 13:14:33.865 25539 25539 E OplusBracketLog: [OplusViewMirrorManager] updateHostViewRootIfNeeded, not support android.view.ViewRootImpl@905058b
+12-15 13:14:33.873 25539 25539 D BufferQueueConsumer: [](id:63c300000016,api:0,p:-1,c:25539) connect: controlledByApp=false
+12-15 13:14:33.875 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=Toast)/@0x2d70114,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:33.879 25539 25573 D BLASTBufferQueue: [VRI[Toast]#22](f:0,a:1) acquireNextBufferLocked size=975x182 mFrameNumber=1 applyTransaction=true mTimestamp=72857885794265(auto) mPendingTransactions.size=0 graphicBufferId=109689169772809 transform=7
+12-15 13:14:33.879 25539 25573 D VRI[Toast]: Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true syncBuffer=false
+12-15 13:14:33.879 25539 25539 D VRI[Toast]: draw finished. seqId=0
+12-15 13:14:33.882 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:33.902 25539 25573 D VRI[Toast]: Received frameCommittedCallback lastAttemptedDrawFrameNum=2 didProduceBuffer=true syncBuffer=false
+12-15 13:14:33.902 25539 25539 D VRI[Toast]: draw finished. seqId=0
+12-15 13:14:34.264 25539 25539 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=1, smallestScreenWidthDp=425, residentWS=false, scenario=0, bounds=Rect(0, 0 - 2780, 1264), relayoutAsync=true, flags=0, newFlags=1457534248, title=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity
+12-15 13:14:34.264 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][2780,1264]}, relayoutAsync:true, mSyncSeqId:0
+12-15 13:14:34.264 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@44798d9
+12-15 13:14:34.264 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity)/@0x200ad1c,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:34.327 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:34.327 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:34.327 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:34.329 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:34.330 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:34.330 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:34.619 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:34.619 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:34.619 25539 25539 W VRI[Toast]: handleResized abandoned!
+12-15 13:14:35.015 25539 25539 D Activity: dispatchKeyEvent to com.winlator.cmod.XServerDisplayActivity@529e327 will call onBackPressed
+12-15 13:14:35.047 25539 25539 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=1, smallestScreenWidthDp=425, residentWS=false, scenario=0, bounds=Rect(0, 0 - 2780, 1264), relayoutAsync=true, flags=0, newFlags=1457534248, title=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity
+12-15 13:14:35.047 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][2780,1264]}, relayoutAsync:true, mSyncSeqId:0
+12-15 13:14:35.047 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@44798d9
+12-15 13:14:35.047 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity)/@0x200ad1c,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:35.774 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:35.774 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:36.333 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:36.333 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:36.333 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:36.335 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:36.335 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:36.335 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:36.866 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:36.866 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:36.866 25539 25539 W VRI[Toast]: handleResized abandoned!
+12-15 13:14:37.337 25539 25539 D OplusScrollToTopManager: Toast,window dying
+12-15 13:14:37.337 25539 25539 D OplusScrollToTopManager: Toast,unregisterSystemUIBroadcastReceiver 
+12-15 13:14:37.337 25539 25539 D OplusScrollToTopManager: Toast, unregisterSystemUIBroadcastReceiver failed java.lang.IllegalArgumentException: Receiver not registered: android.view.OplusScrollToTopManager$2@ef897e5
+12-15 13:14:37.337 25539 25539 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@436fa81
+12-15 13:14:37.338 25539 25539 D HWUI    : RenderProxy::destroy: this=0x7c50b26400, mContext=0x7cb8a22000
+12-15 13:14:37.338 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7db831bdc0, surface=NULL
+12-15 13:14:37.339 25539 25539 D BLASTBufferQueue: [VRI[Toast]#22](f:0,a:2) destructor()
+12-15 13:14:37.339 25539 25539 D BufferQueueConsumer: [VRI[Toast]#22(BLAST Consumer)22](id:63c300000016,api:0,p:-1,c:25539) disconnect
+12-15 13:14:38.338 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:38.339 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:38.339 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:38.342 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/lib/arm64'
+12-15 13:14:38.342 25539 27986 D vulkan  : searching for layers in '/data/app/~~MS5J5kuLHQx6CSmPLd2PfA==/com.ludashi.benchmark-5-n3oL66q36shd72C_Y9Ng==/base.apk!/lib/arm64-v8a'
+12-15 13:14:38.343 25539 27986 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+12-15 13:14:38.747 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:38.748 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:39.985 25539 25539 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+12-15 13:14:39.986 25539 25539 D ViewRootImplExtImpl: the up motion event handled by client, just return
+12-15 13:14:40.000 25539 25539 D WindowManager: Add to mViews: com.android.internal.policy.DecorView{fe5d0d1 V.E...... R.....I. 0,0-0,0 alpha=1.0 viewInfo = }[XServerDisplayActivity],pkg= com.ludashi.benchmark
+12-15 13:14:40.000 25539 25573 D skia    : setRusSupported enable 1
+12-15 13:14:40.000 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: statusBars navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: , type: 1, call: android.view.InsetsController.controlAnimationUnchecked:1454 android.view.InsetsController.applyAnimation:2164 android.view.InsetsController.applyAnimation:2138 android.view.InsetsController.hide:1402 android.view.InsetsController.hide:1312 android.view.ViewRootImpl.controlInsetsForCompatibility:3557 android.view.ViewRootImpl.setView:1707 android.view.WindowManagerGlobal.addView:463 android.view.WindowManagerImpl.addView:158 android.app.Dialog.show:370 
+12-15 13:14:40.007 25539 25539 D ViewRootImplExtImpl: onDisplayChanged -1 for VRI android.view.ViewRootImpl@fe747a4
+12-15 13:14:40.008 25539 25539 D GameModeSignal: GameState set: playing=false (mode=1)
+12-15 13:14:40.008 25539 25539 D PerfPriority: Priority boost: restored 3 thread(s)
+12-15 13:14:40.008 25539 25539 D PerformanceManager: Performance profile restored on game stop
+12-15 13:14:40.010 25539 25539 E OplusBracketLog: [OplusViewMirrorManager] updateHostViewRootIfNeeded, not support android.view.ViewRootImpl@fe747a4
+12-15 13:14:40.011 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window pukey_goddess_shot_trick-win64-shipping.exe
+12-15 13:14:40.011 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window pukey_goddess_shot_trick-win64-shipping.exe
+12-15 13:14:40.012 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window pukey_goddess_shot_trick-win64-shipping.exe
+12-15 13:14:40.012 25539 25539 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=1, smallestScreenWidthDp=0, residentWS=false, scenario=0, bounds=Rect(0, 0 - 2780, 1264), relayoutAsync=false, flags=0, newFlags=1457520648, title=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity
+12-15 13:14:40.014 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window 
+12-15 13:14:40.015 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window wfm.exe
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window wfm.exe
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window wfm.exe
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window wfm.exe
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window 
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window 
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window 
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window 
+12-15 13:14:40.016 25539 27976 D XServerDisplayActivity: onDestroyWindow: Destroying window explorer.exe
+12-15 13:14:40.017 25539 29584 I Process : Sending signal. PID: 27977 SIG: 9
+12-15 13:14:40.018 25539 29584 I Process : Sending signal. PID: 27984 SIG: 9
+12-15 13:14:40.018 25539 29584 I NetworkInfoUpdate: Stopping NetworkInfoUpdateComponent...
+12-15 13:14:40.020 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: navigationBars, type: 2, call: android.view.InsetsController.controlAnimationUnchecked:1454 android.view.InsetsController.applyAnimation:2164 android.view.InsetsController.applyAnimation:2138 android.view.InsetsController.onControlsChanged:1140 android.view.ViewRootImpl.relayoutWindow:10369 android.view.ViewRootImpl.performTraversals:4158 android.view.ViewRootImpl.doTraversal:3311 android.view.ViewRootImpl$TraversalRunnable.run:11521 android.view.Choreographer$CallbackRecord.run:1638 android.view.Choreographer$CallbackRecord.run:1647 
+12-15 13:14:40.020 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(0, 0), format:-2, blastBufferQueue:null
+12-15 13:14:40.020 25539 25539 D BufferQueueConsumer: [](id:63c300000017,api:0,p:-1,c:25539) connect: controlledByApp=false
+12-15 13:14:40.023 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity)/@0x380b54b,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:40.024 25539 29584 I Process : Sending signal. PID: 27977 SIG: 15
+12-15 13:14:40.024 25539 29584 D ProcessHelper: Process terminated with pid: 27977
+12-15 13:14:40.024 25539 29584 I Process : Sending signal. PID: 27984 SIG: 15
+12-15 13:14:40.024 25539 29584 D ProcessHelper: Process terminated with pid: 27984
+12-15 13:14:40.024 25539 29584 I Process : Sending signal. PID: 28006 SIG: 15
+12-15 13:14:40.024 25539 29584 D ProcessHelper: Process terminated with pid: 28006
+12-15 13:14:40.024 25539 29584 I Process : Sending signal. PID: 28044 SIG: 15
+12-15 13:14:40.027 25539 29584 D ProcessHelper: Process terminated with pid: 28044
+12-15 13:14:40.027 25539 29584 I Process : Sending signal. PID: 28049 SIG: 15
+12-15 13:14:40.027 25539 29584 D ProcessHelper: Process terminated with pid: 28049
+12-15 13:14:40.027 25539 29584 I Process : Sending signal. PID: 28060 SIG: 15
+12-15 13:14:40.027 25539 29584 D ProcessHelper: Process terminated with pid: 28060
+12-15 13:14:40.027 25539 29584 I Process : Sending signal. PID: 28065 SIG: 15
+12-15 13:14:40.028 25539 25573 D BLASTBufferQueue: [VRI[XServerDisplayActivity]#23](f:0,a:1) acquireNextBufferLocked size=2780x1264 mFrameNumber=1 applyTransaction=true mTimestamp=72864034833342(auto) mPendingTransactions.size=0 graphicBufferId=109689169772815 transform=7
+12-15 13:14:40.028 25539 25573 D VRI[XServerDisplayActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true syncBuffer=false
+12-15 13:14:40.028 25539 25539 D VRI[XServerDisplayActivity]: draw finished. seqId=0
+12-15 13:14:40.028 25539 29584 D ProcessHelper: Process terminated with pid: 28065
+12-15 13:14:40.028 25539 29584 I Process : Sending signal. PID: 28085 SIG: 15
+12-15 13:14:40.028 25539 29584 D ProcessHelper: Process terminated with pid: 28085
+12-15 13:14:40.028 25539 29584 I Process : Sending signal. PID: 28090 SIG: 15
+12-15 13:14:40.028 25539 29584 D ProcessHelper: Process terminated with pid: 28090
+12-15 13:14:40.028 25539 29584 I Process : Sending signal. PID: 28095 SIG: 15
+12-15 13:14:40.028 25539 29584 D ProcessHelper: Process terminated with pid: 28095
+12-15 13:14:40.030 25539 25539 D callGcSupression: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+12-15 13:14:40.031 25539 25539 W VRI[XServerDisplayActivity]: handleResized abandoned!
+12-15 13:14:40.031 25539 25539 W VRI[XServerDisplayActivity]: handleResized, msg:, frameChanged:false, configChanged:false, displayChanged:false, attachedFrameChanged:false, compatScaleChanged:false, pendingDragResizing=false
+12-15 13:14:40.043 25539 25539 E OplusDisplayModeManager: has been initialized.
+12-15 13:14:40.043 25539 25539 D SurfaceView: 95460250 dispatchDraw mDrawFinished true isAboveParent false (mPrivateFlags & PFLAG_SKIP_DRAW) 128
+12-15 13:14:40.043 25539 25539 D SurfaceView: 95460250 clearSurfaceViewPort mCornerRadius 0.0
+12-15 13:14:40.052 25539 27985 D GameModeSignal: GameState set: playing=false (mode=1)
+12-15 13:14:40.052 25539 27985 D PerfPriority: Priority boost: restored 0 thread(s)
+12-15 13:14:40.052 25539 27985 D PerformanceManager: Performance profile restored on game stop
+12-15 13:14:40.053 25539 29589 I NetworkInfoUpdate: Stopping NetworkInfoUpdateComponent...
+12-15 13:14:40.059 25539 25573 D VRI[XServerDisplayActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=3 didProduceBuffer=true syncBuffer=false
+12-15 13:14:40.059 25539 25539 D VRI[XServerDisplayActivity]: draw finished. seqId=0
+12-15 13:14:40.065 25539 29589 I Process : Sending signal. PID: 28006 SIG: 15
+12-15 13:14:40.065 25539 29589 D ProcessHelper: Process terminated with pid: 28006
+12-15 13:14:40.065 25539 29589 I Process : Sending signal. PID: 28049 SIG: 15
+12-15 13:14:40.065 25539 29589 D ProcessHelper: Process terminated with pid: 28049
+12-15 13:14:40.065 25539 29589 I Process : Sending signal. PID: 28060 SIG: 15
+12-15 13:14:40.065 25539 29589 D ProcessHelper: Process terminated with pid: 28060
+12-15 13:14:40.065 25539 29589 I Process : Sending signal. PID: 28065 SIG: 15
+12-15 13:14:40.065 25539 29589 D ProcessHelper: Process terminated with pid: 28065
+12-15 13:14:40.065 25539 29589 I Process : Sending signal. PID: 28085 SIG: 15
+12-15 13:14:40.065 25539 29589 D ProcessHelper: Process terminated with pid: 28085
+12-15 13:14:40.065 25539 29589 I Process : Sending signal. PID: 28090 SIG: 15
+12-15 13:14:40.065 25539 29589 D ProcessHelper: Process terminated with pid: 28090
+12-15 13:14:40.065 25539 29589 I Process : Sending signal. PID: 28095 SIG: 15
+12-15 13:14:40.065 25539 29589 D ProcessHelper: Process terminated with pid: 28095
+12-15 13:14:40.074 25539 25539 D VRI[XServerDisplayActivity]: onFocusEvent false
+12-15 13:14:40.074 25539 25539 D VRI[XServerDisplayActivity]: onFocusEvent true
+12-15 13:14:40.328 25539 25539 D InsetsController: setRequestedVisibleTypes, mRequestedVisibleTypes: navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, requestedVisibleTypes: navigationBars captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays, visibleTypes: navigationBars, type: 2, call: android.view.InsetsController.notifyFinished:1856 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:86 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:995 android.os.Handler.dispatchMessage:105 android.os.Looper.loopOnce:288 android.os.Looper.loop:393 android.app.ActivityThread.main:9529 java.lang.reflect.Method.invoke:-2 
+12-15 13:14:40.408 25539 25539 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=1, smallestScreenWidthDp=425, residentWS=false, scenario=0, bounds=Rect(0, 0 - 2780, 1264), relayoutAsync=true, flags=0, newFlags=1457534248, title=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity
+12-15 13:14:40.409 25539 25539 D VRI[XServerDisplayActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(2780, 1264), mLastSurfaceSize:Point(2780, 1264), mWidth:2780, mHeight:1264, requestedWidth:2780, requestedHeight:1264, transformHint:4, installOrientation:0, displayRotation:1, isSurfaceValid:true, attr.flag:-1920924288, tmpFrames:ClientWindowFrames{frame=[0,0][2780,1264] display=[0,0][2780,1264] parentFrame=[0,0][2780,1264]}, relayoutAsync:true, mSyncSeqId:0
+12-15 13:14:40.409 25539 25539 W VRI[XServerDisplayActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(2780, 1264), lastSurfaceSize:Point(2780, 1264), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@44798d9
+12-15 13:14:40.409 25539 25539 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity)/@0x200ad1c,currentBufferRatio=1.0,desiredRatio=1.0
+12-15 13:14:40.593 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7db8312040, surface=NULL
+12-15 13:14:40.609 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7c55e181c0, surface=NULL
+12-15 13:14:40.626 25539 25573 D HWUI    : SkiaOpenGLPipeline::setSurface: this=0x7db831bdc0, surface=NULL
+12-15 13:14:41.089 25539 25577 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,This com.android.internal.policy.DecorView{f465365 V.E...... R....... 0,0-2780,1264 aid=1 alpha=1.0 viewInfo = }[XServerDisplayActivity] change focus to false
+12-15 13:14:41.089 25539 25577 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,This com.android.internal.policy.DecorView{fe5d0d1 V.E...... R......D 0,0-2780,1264 aid=1073741851 alpha=1.0 viewInfo = }[XServerDisplayActivity] change focus to true
+12-15 13:14:42.116 25539 29589 I Process : Sending signal. PID: 28065 SIG: 9
+12-15 13:14:42.119 25539 29584 I Process : Sending signal. PID: 28065 SIG: 9
+12-15 13:14:42.119 25539 29584 D ProcessHelper: Process killed with pid: 28065
+12-15 13:14:42.119 25539 29589 D ProcessHelper: Process killed with pid: 28065
+12-15 13:14:42.125 25539 25539 I DirectHidRumbleEngine: releaseClaim: claimCount=0, sessions=0
+12-15 13:14:42.125 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,window dying
+12-15 13:14:42.125 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity,unregisterSystemUIBroadcastReceiver 
+12-15 13:14:42.125 25539 25539 D OplusScrollToTopManager: com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity, unregisterSystemUIBroadcastReceiver failed java.lang.IllegalArgumentException: Receiver not registered: android.view.OplusScrollToTopManager$2@5a8355e
+12-15 13:14:42.125 25539 25539 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@5c870e
