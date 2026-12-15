@@ -1,0 +1,7 @@
+{
+  "file_format_version": "1.0.0",
+  "ICD": {
+    "library_path": "/data/data/com.winlator.cmod/files/contents/adrenotools/Mesa-PanVK-26.3.0-devel-795ca7ff/libvulkan_panfrost.so",
+    "api_version": "1.4.363"
+  }
+}

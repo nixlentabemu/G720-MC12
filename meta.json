@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "Mesa-PanVK-26.3.0-devel-795ca7ff",
+  "description": "Mesa PanVK 26.3.0-devel (git-795ca7ff3e): Vulkan driver for Mali GPUs on the mali_kbase kernel driver, package 26.3.1. Package for ludashi (com.winlator.cmod); see README-ludashi.txt for the direct-ICD (no wrapper) setting.",
+  "author": "panvk-kbase-android",
+  "packageVersion": "26.3.1",
+  "vendor": "Mesa",
+  "driverVersion": "Mesa 26.3.0-devel (git-795ca7ff3e, p0175, 2026-10-31)",
+  "minApi": 28,
+  "libraryName": "libvulkan_panfrost.so"
+}
